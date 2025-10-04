@@ -23,4 +23,11 @@ Ultimately, this project seeks to bridge traditional clinical testing with moder
 Overall, this project seeks to bridge traditional clinical testing with modern digital tools, offering a scalable, accessible method to recognize cognitive decline associated with Alzheimer’s disease.
 >>>>>>> 192f333 (README Updated)
 
+ ## RUNNING TODO ##
+ ---
+* Train Convolutional Neural Network; PyTorch or TeachableMachine
+* TeachableMachine/TensorFlow patient confidentiality??
+
+ ---
+
 
