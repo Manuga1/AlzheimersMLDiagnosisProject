@@ -17,7 +17,6 @@ The project aims to:
 
 * Create a framework that can eventually be extended with machine learning models to improve diagnostic sensitivity and specificity.
 
-<<<<<<< HEAD
 Ultimately, this project seeks to bridge traditional clinical testing with modern digital tools, offering a scalable, accessible method to recognize cognitive decline associated with Alzheimer’s disease.
 =======
 Overall, this project seeks to bridge traditional clinical testing with modern digital tools, offering a scalable, accessible method to recognize cognitive decline associated with Alzheimer’s disease.
